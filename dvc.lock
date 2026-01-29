@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 4b8fd34ed0c088c417c4742b6867536d
+      size: 334
+    outs:
+    - path: download/CTD_chemicals_diseases.csv.gz
+      hash: md5
+      md5: a6b37ba1dd2b7b0f171c1ce30a17a166
+      size: 159474013
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/CTD_chemicals_diseases.csv.gz
+      hash: md5
+      md5: a6b37ba1dd2b7b0f171c1ce30a17a166
+      size: 159474013
+    - path: stages/02_build.py
+      hash: md5
+      md5: f07d932b07f5e7ceca286121562ab3ef
+      size: 1618
+    outs:
+    - path: brick/ctd_chemical_disease.parquet
+      hash: md5
+      md5: c54eafd040a0df28c75e89dc7468abdf
+      size: 73482025

@@ -1,0 +1,24 @@
+{
+  "@context": {
+    "prov": "http://www.w3.org/ns/prov#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "schema": "https://schema.org/"
+  },
+  "@type": "prov:Entity",
+  "prov:wasGeneratedBy": {
+    "@type": "prov:Activity",
+    "prov:wasAssociatedWith": "BioBricks.ai Agentic Builder",
+    "prov:startedAtTime": "2026-01-29T00:00:00Z"
+  },
+  "prov:wasDerivedFrom": {
+    "@type": "prov:Entity",
+    "schema:url": "http://ctdbase.org/reports/CTD_chemicals_diseases.csv.gz",
+    "schema:name": "CTD_chemicals_diseases.csv.gz",
+    "dcterms:publisher": "Comparative Toxicogenomics Database (CTD)",
+    "dcterms:issued": "2026-01-29",
+    "dcterms:license": "http://ctdbase.org/about/legal.jsp",
+    "schema:citation": "Davis AP, et al. The Comparative Toxicogenomics Database: update 2023. Nucleic Acids Res. 2023 Jan 6;51(D1):D1257-D1262."
+  },
+  "dcterms:accessRights": "Public",
+  "prov:generatedAtTime": "2026-01-29T00:00:00Z"
+}

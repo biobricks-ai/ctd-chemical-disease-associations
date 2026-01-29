@@ -1,0 +1,77 @@
+{
+  "@context": "http://www.w3.org/ns/csvw",
+  "tables": [{
+    "url": "brick/ctd_chemical_disease.parquet",
+    "tableSchema": {
+      "columns": [
+        {
+          "name": "ChemicalName",
+          "titles": "Chemical Name",
+          "dc:description": "Name of the chemical.",
+          "datatype": "string",
+          "required": true
+        },
+        {
+          "name": "ChemicalID",
+          "titles": "Chemical ID",
+          "dc:description": "MeSH identifier for the chemical.",
+          "datatype": "string",
+          "required": true
+        },
+        {
+          "name": "CasRN",
+          "titles": "CAS Registry Number",
+          "dc:description": "CAS Registry Number for the chemical.",
+          "datatype": "string",
+          "propertyUrl": "http://semanticscience.org/resource/CHEMINF_000446"
+        },
+        {
+          "name": "DiseaseName",
+          "titles": "Disease Name",
+          "dc:description": "Name of the disease.",
+          "datatype": "string",
+          "required": true
+        },
+        {
+          "name": "DiseaseID",
+          "titles": "Disease ID",
+          "dc:description": "MeSH or OMIM identifier for the disease.",
+          "datatype": "string",
+          "required": true
+        },
+        {
+          "name": "DirectEvidence",
+          "titles": "Direct Evidence",
+          "dc:description": "Type of direct evidence for the association (e.g., marker/mechanism or therapeutic).",
+          "datatype": "string"
+        },
+        {
+          "name": "InferenceGeneSymbol",
+          "titles": "Inference Gene Symbol",
+          "dc:description": "Gene symbol used to infer the association.",
+          "datatype": "string"
+        },
+        {
+          "name": "InferenceScore",
+          "titles": "Inference Score",
+          "dc:description": "Score reflecting the degree of similarity between CTD chemical-gene-disease networks.",
+          "datatype": "number"
+        },
+        {
+          "name": "OmimIDs",
+          "titles": "OMIM IDs",
+          "dc:description": "OMIM identifiers associated with the disease.",
+          "datatype": "string"
+        },
+        {
+          "name": "PubMedIDs",
+          "titles": "PubMed IDs",
+          "dc:description": "PubMed identifiers for the references supporting the association.",
+          "datatype": "string"
+        }
+      ],
+      "aboutUrl": "http://ctdbase.org/detail.go?type=chem&acc={ChemicalID}"
+    }
+  }],
+  "dc:conformsTo": "http://www.w3.org/ns/csvw"
+}

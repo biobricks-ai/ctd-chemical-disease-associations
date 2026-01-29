@@ -1,0 +1,24 @@
+{
+  "@context": [
+    "http://www.w3.org/ns/csvw",
+    {
+      "schema": "https://schema.org/",
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dcterms": "http://purl.org/dc/terms/",
+      "prov": "http://www.w3.org/ns/prov#"
+    }
+  ],
+  "@type": "schema:Dataset",
+  "schema:name": "ctd-chemical-disease-associations",
+  "schema:description": "The Comparative Toxicogenomics Database (CTD) Chemical-Disease Associations dataset contains curated associations between chemicals and diseases. These associations are either direct (curated from literature) or inferred (via gene interactions). The dataset includes information on the chemical (Name, MeSH ID, CAS RN), the disease (Name, MeSH/OMIM ID), and the evidence supporting the association (Direct Evidence codes, Inference Gene, Inference Score, PubMed IDs). This data is crucial for understanding environmental influences on human health, specifically how environmental chemicals may affect disease states.",
+  "schema:keywords": ["toxicology", "chemical-disease", "environmental health", "CTD", "associations"],
+  "dcterms:license": "http://ctdbase.org/about/legal.jsp",
+  "schema:dateCreated": "2026-01-29",
+  "schema:version": "1.0.0",
+  "schema:creator": {"@type": "schema:Organization", "schema:name": "BioBricks.ai"},
+  "dcat:distribution": [{
+    "@type": "dcat:Distribution",
+    "dcat:downloadURL": "brick/ctd_chemical_disease.parquet",
+    "dcat:mediaType": "application/x-parquet"
+  }]
+}

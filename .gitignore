@@ -1,0 +1,6 @@
+.venv/
+download/
+brick/
+__pycache__/
+.dvc/tmp/
+.dvc/cache/
