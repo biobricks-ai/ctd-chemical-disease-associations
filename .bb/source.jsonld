@@ -1,0 +1,50 @@
+{
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/ctd-chemical-disease-associations",
+  "dcterms:title": "CTD Chemical\u2013Disease Associations",
+  "dcterms:description": "Curated and inferred chemical\u2013disease associations from the Comparative Toxicogenomics Database (CTD), built from CTD_chemicals_diseases.csv.gz. Each row links a chemical (Name, MeSH ID, CAS RN) to a disease (MeSH/OMIM ID) with direct-evidence codes, inference gene/score, and supporting PubMed IDs.",
+  "dcterms:license": [
+    {
+      "@id": "https://ctdbase.org/about/legal.jsp",
+      "dcterms:title": "CTD Data Usage / Legal Notice"
+    },
+    "proprietary: CTD data reproduction or use for commercial purpose is prohibited without prior express written permission; commercial license required"
+  ],
+  "biobricks:licenseName": "CTD Data Usage / Legal Notice (custom terms \u2014 non-commercial without permission)",
+  "biobricks:licenseClass": "restricted",
+  "biobricks:merckCommercialUse": "prohibited",
+  "dcterms:publisher": "MDI Biological Laboratory and NC State University",
+  "dcterms:creator": "Comparative Toxicogenomics Database (CTD)",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "https://ctdbase.org/about/legal.jsp",
+      "quote": "Any reproduction or use for commercial purpose is prohibited without the prior express written permission of the MDI Biological Laboratory and NC State University.",
+      "confidence": "high"
+    },
+    {
+      "source": "https://ctdbase.org/about/legal.jsp",
+      "quote": "All forms of publication (e.g., web sites, research papers, databases, software applications, etc.) that use or rely on CTD data must cite CTD.",
+      "confidence": "high"
+    },
+    {
+      "source": "stages/01_download.py",
+      "quote": "url = \"http://ctdbase.org/reports/CTD_chemicals_diseases.csv.gz\"",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by BioBricks licensing-provenance annotation agent (Claude). All data originates from the Comparative Toxicogenomics Database (CTD, ctdbase.org), confirmed by the download stage URL (ctdbase.org/reports or /downloads) and the brick's own dcterms:license pointing to ctdbase.org/about/legal.jsp. The authoritative CTD legal page states commercial reproduction/use is PROHIBITED without prior express written permission of MDI Biological Laboratory and NC State University, and requires citation and CTD notification for any redistribution. Therefore class=restricted, merckCommercialUse=prohibited. NLM-derived fields (MeSH/PubMed) carry additional NLM attribution obligations. HUMAN REVIEWER: a commercial licensee (Merck) would need a separate written license from MDI Biological Laboratory / NC State (contact Catalyst Research) before any commercial use or redistribution.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "http://ctdbase.org/reports/CTD_chemicals_diseases.csv.gz",
+      "dcterms:title": "CTD Chemical\u2013disease associations report (CTD_chemicals_diseases.csv.gz)",
+      "dcterms:license": {
+        "@id": "https://ctdbase.org/about/legal.jsp",
+        "dcterms:title": "CTD Data Usage / Legal Notice"
+      },
+      "dcterms:publisher": "MDI Biological Laboratory and NC State University"
+    }
+  ]
+}
